@@ -1,0 +1,14 @@
+backend/.venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/tests/__pycache__/
+backend/cloud_pricing_archive/
+backend/.pytest_cache/
+*.py[cod]
+.env
+.env.*
+!.env.example
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+.DS_Store
